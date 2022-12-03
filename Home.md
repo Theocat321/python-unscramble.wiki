@@ -1,1 +1,3 @@
 Welcome to the python-unscramble wiki!
+
+The initial idea came to mind when in a lesson and my teacher recognised that people can understand words when the first and last letters are correct for the word and the remaining letters are scrambled up. This made my think of teaching a computer to do this using ML. On reflection I thought a more useful version could be any scrambled word without the first and last letter being correct, just all scrambled up. The solution also doesn't require machine learning and I have two ideas on what to do.
